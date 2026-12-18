@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OptiPortafolio Bolivia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c0e;--card:#14161a;--bd:#2a2e35;--fg:#ecebe6;--mut:#9aa0a8;--acc:#c9a96a;--ok:#5ec2a0;--bad:#e5766b;--c0:#e5766b;--c1:#6ea8fe;--c2:#5ec2a0;--c3:#c9a96a;--c4:#b48ee0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--fg);font:300 16px/1.6 Jost,system-ui,sans-serif;background:var(--bg) radial-gradient(1200px 500px at 70% -10%,#1c1f26 0,transparent 60%);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E"),radial-gradient(1200px 500px at 70% -10%,#1c1f26 0,transparent 60%)}
+main{max-width:1060px;margin:0 auto;padding:0 18px 60px}
+h1,h2,h3{font-family:Italiana,serif;font-weight:400;text-transform:uppercase;letter-spacing:.22em}
+h1{font-size:clamp(30px,6vw,58px);line-height:1.1;margin:0 0 14px}h2{font-size:22px;margin:0 0 14px;color:var(--acc)}
+.hero{padding:70px 0 34px}.lead{max-width:640px;color:var(--mut);font-size:18px}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}.step{border:1px solid var(--bd);border-radius:99px;padding:6px 16px;font-size:13px;letter-spacing:.08em;color:var(--mut)}
+.step.on{border-color:var(--acc);color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px;margin-top:20px;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}
+th{font-weight:500;color:var(--mut);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+th,td{padding:8px;text-align:right;border-bottom:1px solid var(--bd);white-space:nowrap}th:first-child,td:first-child{text-align:left}
+input,select,textarea{background:#0e1013;color:var(--fg);border:1px solid var(--bd);border-radius:8px;padding:7px 9px;font:inherit;width:96px}
+input.n{width:200px}input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+textarea{width:100%;min-height:96px;font:13px monospace}
+button{background:var(--acc);color:#14110a;border:0;border-radius:8px;padding:9px 16px;font:500 14px Jost;cursor:pointer;margin:8px 8px 0 0;transition:.2s}button:hover{filter:brightness(1.1)}
+button.g{background:transparent;color:var(--fg);border:1px solid var(--bd)}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:end}.row label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:4px}
+.tag{font-size:11px;border:1px solid var(--bd);border-radius:6px;padding:1px 7px;color:var(--mut);margin-left:6px}.tag.s{color:var(--acc);border-color:var(--acc)}
+.alert{border-left:3px solid var(--acc);background:#1b1a14;padding:10px 14px;border-radius:6px;margin:8px 0;font-size:14px}.alert.bad{border-color:var(--bad);background:#201413}
+.note{color:var(--mut);font-size:13px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--fg);font:12px Jost}.muted text,text.m{fill:var(--mut)}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:6px}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+footer{margin-top:40px;color:var(--mut);font-size:13px;text-align:center;letter-spacing:.06em}
+details summary{cursor:pointer;color:var(--acc)}
+@media(max-width:640px){.card{padding:14px}input.n{width:140px}}
+@media print{body{background:#fff;color:#000}.card{background:#fff;border-color:#bbb}button,details,.steps{display:none}h2{color:#000}svg text{fill:#000}}
+.badge{display:inline-block;padding:4px 16px;border-radius:99px;font-weight:500;letter-spacing:.1em}.badge.go{background:var(--acc);color:#14110a}.badge.keep{background:var(--ok);color:#06140f}.up{border:1px dashed var(--bd);border-radius:10px;padding:14px;margin-bottom:14px}select{width:auto}
+</style></head><body><main>
+<header class="hero"><h1>OptiPortafolio<br>Bolivia</h1>
+<p class="lead">Compara tu portafolio actual con cuatro alternativas optimizadas (Markowitz, mínimo riesgo, paridad de riesgo y Black-Litterman) y entiende el resultado en lenguaje sencillo.</p>
+<div class="steps"><span class="step">1 · Extracción (Gemini / ChatGPT)</span><span class="step on">2 · Optimización (esta página)</span><span class="step">3 · Informe (ChatGPT / Claude)</span></div></header>
+
+<section class="card"><h2>1 · Datos del portafolio</h2>
+<div class="up"><p class="note"><b>Subir archivo (Excel o CSV).</b> Puede ser una tabla de portafolio (activo, peso, retorno, volatilidad) o un histórico de precios o retornos con una columna por activo. Con el histórico, las volatilidades y las correlaciones se calculan con datos reales.</p><div class="row"><label>Archivo<input id="file" type="file" accept=".xlsx,.xls,.csv,.txt" style="width:260px"></label><label>El histórico trae<select id="ftipo"><option value="auto">Detectar</option><option value="precios">Precios</option><option value="retornos">Retornos</option></select></label><label>Frecuencia<select id="ffreq"><option value="12">Mensual</option><option value="52">Semanal</option><option value="252">Diaria</option></select></label></div><div id="fmsg"></div></div>
+<div class="row"><label>Tasa libre de riesgo (%)<input id="rf" type="number" step="0.1"></label>
+<label>Máximo por defecto (%)<input id="cap" type="number" step="5"></label>
+<label>Mínimo por defecto (%)<input id="min" type="number" step="1"></label><label>Perfil del inversionista<select id="perfil"><option value="moderado">Moderado</option><option value="conservador">Conservador</option><option value="agresivo">Agresivo</option></select></label><label>Monto total (Bs, opcional)<input id="capital" type="number" step="1000" placeholder="0"></label><button class="g" id="demo">Cargar caso de demo</button></div>
+<div class="scroll"><table id="ta"></table></div>
+<button id="add">+ Activo</button><button class="g" id="del">− Quitar último</button>
+<details style="margin-top:14px"><summary>Pegar datos extraídos por la IA</summary>
+<p class="note">Una línea por activo: <code>nombre;peso;retorno;volatilidad</code>. Acepta comas decimales, «%» y textos como «aprox.».</p>
+<textarea id="paste" aria-label="Datos pegados"></textarea><button id="load">Cargar tabla</button></details>
+<div id="dq"></div></section>
+
+<section class="card"><h2>2 · Correlaciones y parámetros</h2>
+<p class="note">El documento original no trae correlaciones: son <b>supuestos editables</b>.</p>
+<div class="row"><button class="g" data-p=".15">Baja</button><button class="g" data-p=".35">Media</button><button class="g" data-p=".6">Alta</button></div>
+<div class="scroll"><table id="tc"></table></div>
+<h3 style="font-size:15px;margin:20px 0 4px">Black-Litterman</h3>
+<div class="row"><label>τ (incertidumbre)<input id="tau" type="number" step="0.01" min="0.01"></label>
+<label>Vista sobre<select id="vi"></select></label><label>Retorno esperado (%)<input id="vq" type="number" step="0.1"></label>
+<label>Confianza (%)<input id="vc" type="number" min="5" max="95" step="5"></label>
+<label>Usar vista<select id="von"><option value="1">Sí</option><option value="0">No</option></select></label></div>
+<p class="note" id="bln"></p></section>
+
+<section class="card"><h2>3 · Resultados</h2><div id="alerts"></div>
+<div class="scroll"><table id="tr"></table></div><div id="txt" style="margin-top:12px"></div></section>
+<section class="card"><h2>Frontera eficiente</h2><div id="fr"></div><div class="leg" id="frl"></div></section>
+<section class="card"><h2>Distribución por activo</h2><div id="wb"></div><div class="leg" id="wl"></div></section>
+<section class="card"><h2>Contribución al riesgo</h2><div id="rb"></div><p class="note">Qué porcentaje del riesgo total aporta cada activo en cada portafolio.</p></section>
+
+<section class="card" style="border-color:var(--acc)"><h2>4 · Recomendación final</h2><div id="recbox"></div></section>
+<section class="card"><h2>Backtest: prueba ciega con el histórico</h2><div id="btbox"></div></section>
+<section class="card"><h2>5 · Siguiente paso del flujo</h2>
+<p class="note">Lleva estos resultados a ChatGPT, Gemini o Claude para redactar el informe ejecutivo en Word.</p>
+<button id="cp">Copiar prompt para el informe</button><button class="g" id="csv">Descargar CSV</button><button class="g" id="js">Descargar JSON</button><button class="g" onclick="print()">Imprimir / PDF</button><span class="note" id="ok"></span></section>
+
+<section class="card"><h2>6 · Informe con IA (Claude)</h2>
+<p class="note">Escribe el informe ejecutivo aquí mismo con tu API key de Anthropic. La clave se guarda solo en esta pestaña y se envía únicamente a api.anthropic.com. Usa la página solo en tu computador: no la publiques con la clave.</p>
+<div class="row"><label>API key<input id="akey" type="password" style="width:260px" autocomplete="off" placeholder="sk-ant-..."></label><label>Modelo<input id="amodel" value="claude-sonnet-5-5" style="width:190px"></label><label>Entidad<input id="aent" value="Inversiones Sur SRL" style="width:190px"></label></div>
+<button id="ai">Generar informe con Claude</button><button class="g" id="acp" hidden>Copiar informe</button><button class="g" id="adoc" hidden>Descargar para Word (.doc)</button>
+<div id="aout" style="margin-top:14px"></div></section>
+<section class="card"><h2>Cómo funciona</h2><p><b>Mínimo riesgo:</b> la mezcla con menor volatilidad posible. <b>Máximo Sharpe:</b> la mejor relación retorno/riesgo (Markowitz). <b>Paridad de riesgo:</b> cada activo aporta el mismo riesgo. <b>Black-Litterman:</b> parte del portafolio actual como equilibrio y lo ajusta con tu opinión (la vista).</p></section>
+<footer>Zarai Ramirez Civera · Adrian Sanchez · Sara Medina<br>Cifras ilustrativas con fines académicos. No es asesoría financiera.</footer>
+</main>
+<script src="js/finance.js"></script><script src="js/xlsx.full.min.js"></script><script src="js/data.js"></script><script src="js/recommend.js"></script><script src="js/app.js"></script><script src="js/extra.js"></script><script src="js/extra2.js"></script></body></html>
